@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+|
+
+<head>
+    <meta charset="UTF-8">
+    |
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Funec Riacho</title>
+    <link rel="stylesheet" href="./calc.css">
+</head>
+
+<body>
+    <div id="container">
+        <h1 id="funec"><strong>Calculadora Funec Riacho</strong></h1>
+        <form name="calc">
+            <div id="calculadora">
+                <input type="text" id="visor" name="visor" readonly>
+                <div id="primeira">
+                    <button type="button" class="botao" onclick="botao('7')">7</button>
+                    <button type="button" class="botao" onclick="botao('8')">8</button>
+                    <button type="button" class="botao" onclick="botao('9')">9</button>
+                    <button type="button" class="botao" onclick="botao('/')">/</button>
+                </div>
+                <div id="segunda">
+                    <button type="button" class="botao" onclick="botao('4')">4</button>
+                    <button type="button" class="botao" onclick="botao('5')">5</button>
+                    <button type="button" class="botao" onclick="botao('6')">6</button>
+                    <button type="button" class="botao" onclick="botao('*')">*</button>
+                </div>
+                <div id="terceira">
+                    <button type="button" class="botao" onclick="botao('1')">1</button>
+                    <button type="button" class="botao" onclick="botao('2')">2</button>
+                    <button type="button" class="botao" onclick="botao('3')">3</button>
+                    <button type="button" class="botao" onclick="botao('-')">-</button>
+                </div>
+                <div id="quarta">
+                    <button type="button" class="botao" onclick="reseta()">C</button>
+                    <button type="button" class="botao" onclick="botao('0')">0</button>
+                    <button type="button" class="botao" onclick="calcula()">=</button>
+                    <button type="button" class="botao" onclick="botao('+')">+</button>
+                </div>
+            </div>
+        </form>
+    </div>
+    <script src="calc.js"></script>
+</body>
+
+</html>
